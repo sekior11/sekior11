@@ -13,13 +13,12 @@
 
 ## 👋 About Me
 
-I'm a 2027 undergraduate student majoring in **Automation** at **Henan Institute of Technology**, focusing on **embedded firmware development, low-power MCU architecture, RTOS/Linux middleware, and automated hardware-in-the-loop testing**.
+I'm an **embedded software developer** focusing on **MCU firmware development, low-power architecture, RTOS/Linux middleware, and automated hardware-in-the-loop testing**.
 
 I enjoy building end-to-end embedded systems—from low-level peripheral drivers and real-time task scheduling to high-speed USB/BLE data acquisition and Python host tooling.
 
 ## 📌 At a Glance
 
-- 🎓 **Education:** B.Eng. in Automation, Henan Institute of Technology (2023.09 – 2027.06)
 - 💻 **Core Stack:** C/C++, Python (PyQt), FreeRTOS, ROS 2 (C++ / QoS / Gazebo), Linux, CMake, Git
 - 🔧 **MCU & Hardware:** STM32, ESP32 (ESP-IDF) · STOP+RTC low-power wakeup, Circular DMA · Oscilloscope & Logic Analyzer
 - 🔌 **Protocols:** UART, RS485 (Modbus RTU), I²C, SPI, BLE (NimBLE), USB & custom frame parsing
@@ -34,13 +33,12 @@ I enjoy building end-to-end embedded systems—from low-level peripheral drivers
 
 ## 👋 关于我
 
-我是**河南工学院自动化专业 2027 届本科生（马森森）**，专注于**嵌入式底层固件开发、低功耗架构、RTOS/Linux 中间件以及自动化测试工具链研发**。
+我是**马森森（Mortal）**，专注于**嵌入式底层固件开发、低功耗架构、RTOS/Linux 中间件以及自动化测试工具链研发**。
 
 热衷于构建软硬件协同的完整嵌入式系统——涵盖外设底层驱动、实时任务调度、USB/BLE/Modbus 通信协议以及 Python 上位机调试与可视化工具。
 
 ## 📌 个人概况
 
-- 🎓 **教育背景：** 河南工学院 · 自动化 · 本科（2023.09 – 2027.06）
 - 💻 **技术栈：** C/C++、Python (PyQt)、FreeRTOS、ROS 2（C++ 节点 / QoS / Gazebo）、Linux、CMake、Git
 - 🔧 **硬件与底层：** STM32 / ESP32（ESP-IDF）、STOP+RTC 周期唤醒、循环 DMA 采集、示波器与逻辑分析仪底层排障
 - 🔌 **通信协议：** UART、RS485 (Modbus RTU)、I²C、SPI、BLE (NimBLE)、USB 及私有帧解析
